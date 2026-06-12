@@ -119,10 +119,3 @@ To package the application into highly optimized, production-ready static assets
 Bash
 npm run build
 The compiled code will be outputted to the /dist directory, ready to be hosted instantly on production-grade providers like Vercel, Netlify, or AWS Amplify.
-
-
-***
-
-### 💡 Quick Tips for Customizing This File:
-* **Repository Links:** Replace `your-username/your-repo-name` with your actual GitHub username and repository project slug.
-* **Environment Keys:** Make sure you don't commit your actual Clerk keys to GitHub; keep the
