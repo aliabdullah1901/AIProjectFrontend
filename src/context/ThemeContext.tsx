@@ -20,10 +20,8 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const root = window.document.documentElement;
     if (theme === 'dark') {
       root.classList.add('dark');
-      document.body.classList.add('dark');
     } else {
       root.classList.remove('dark');
-      document.body.classList.remove('dark');
     }
     localStorage.setItem('theme', theme);
   }, [theme]);
@@ -37,6 +35,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useTheme = () => {
   const context = useContext(ThemeContext);
   if (!context) throw new Error('useTheme must be used within a ThemeProvider');
